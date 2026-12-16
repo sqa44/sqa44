@@ -56,7 +56,6 @@ Job board that pulls offers from other sites. React, Express, PostgreSQL, Docker
 
 ---
 
-<p>
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=sqa44&show_icons=true&hide_border=true&hide_rank=true&theme=transparent" alt="GitHub stats" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sqa44&layout=compact&hide_border=true&theme=transparent" alt="Top languages" />
+<p align="center">
+  <img src="metrics.svg" alt="GitHub stats" />
 </p>
